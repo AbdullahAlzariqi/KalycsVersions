@@ -1,0 +1,26 @@
+# Releases
+
+This repository hosts **public release artifacts** (installers, binaries, and packaged builds).
+
+There is **no source code** in this repository.
+
+---
+
+## 📦 Downloads
+
+All downloadable files are available under **GitHub Releases**.
+
+➡️ **Go to:**  
+https://github.com/<USERNAME>/<REPO>/releases
+
+Each release includes:
+- Versioned artifacts (e.g. `.dmg`, `.zip`)
+- Release notes
+- Stable public download links
+
+---
+
+## 🔖 Versioning
+
+Releases follow semantic versioning:
+
